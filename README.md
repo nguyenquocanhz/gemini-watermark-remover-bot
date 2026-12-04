@@ -1,60 +1,60 @@
 # Gemini Watermark Remover — Telegram Bot
 
-Telegram bot xoa watermark Gemini (diamond/sparkle logo) tu anh va video, strip C2PA/EXIF metadata.
+Telegram bot xoá watermark Gemini (diamond/sparkle logo) từ ảnh và video, xoá C2PA/EXIF metadata.
 
-## Tinh nang
+## Tính năng
 
-- Xoa watermark Gemini bang **reverse alpha-blend** + NCC template matching
-- Ho tro 3 kich thuoc watermark: 36px, 48px, 96px
-- Fallback **inpainting** khi khong detect duoc template
-- Strip **C2PA**, **EXIF**, **XMP** metadata
-- Ho tro anh (JPEG, PNG, WebP) va video (MP4, MOV, MKV)
-- **CUDA GPU acceleration** (optional, auto-fallback CPU)
+- Xoá watermark Gemini bằng **reverse alpha-blend** + NCC template matching
+- Hỗ trợ 3 kích thước watermark: 36px, 48px, 96px
+- Fallback **inpainting** khi không detect được template
+- Xoá **C2PA**, **EXIF**, **XMP** metadata
+- Hỗ trợ ảnh (JPEG, PNG, WebP) và video (MP4, MOV, MKV)
+- **CUDA GPU acceleration** (tuỳ chọn, tự động fallback CPU)
 
-## Thuat toan
+## Thuật toán
 
 ```
 watermarked = alpha * logo + (1 - alpha) * original
 original = (watermarked - alpha * logo) / (1 - alpha)
 ```
 
-Dua tren: [froggeric/gemini-watermark-and-synthid-remover](https://github.com/froggeric/gemini-watermark-and-synthid-remover)
+Dựa trên: [froggeric/gemini-watermark-and-synthid-remover](https://github.com/froggeric/gemini-watermark-and-synthid-remover)
 
-## Cai dat
+## Cài đặt
 
 ```bash
 pip install -r requirements.txt
 ```
 
-GPU (optional):
+GPU (tuỳ chọn):
 ```bash
 pip install cupy-cuda12x    # CUDA 12.x (RTX 30/40/50)
-# hoac
+# hoặc
 pip install cupy-cuda11x    # CUDA 11.x (GTX 10/16/20)
 ```
 
-## Chay bot
+## Chạy bot
 
-1. Tao bot tren [@BotFather](https://t.me/BotFather) va lay token
-2. Tao file `.env`:
+1. Tạo bot trên [@BotFather](https://t.me/BotFather) và lấy token
+2. Tạo file `.env`:
 ```
 TELEGRAM_BOT_TOKEN=your_token_here
 ```
-3. Chay:
+3. Chạy:
 ```bash
 python bot.py
 ```
 
-## Lenh bot
+## Lệnh bot
 
-| Lenh | Mo ta |
+| Lệnh | Mô tả |
 |------|-------|
-| `/start` | Huong dan su dung |
-| `/help` | Tro giup |
-| `/gpu` | Thong tin GPU |
-| `/about` | Thong tin bot |
+| `/start` | Hướng dẫn sử dụng |
+| `/help` | Trợ giúp |
+| `/gpu` | Thông tin GPU |
+| `/about` | Thông tin bot |
 
-## Cau truc
+## Cấu trúc
 
 ```
 bot.py                    # Telegram bot
@@ -66,15 +66,15 @@ benchmark_colab.ipynb     # Google Colab benchmark
 
 ## Benchmark (GTX 1650 Ti vs CPU)
 
-| Size | CPU | GPU | Winner |
-|------|-----|-----|--------|
+| Kích thước | CPU | GPU | Kết quả |
+|------------|-----|-----|---------|
 | 512x512 | 24ms | 27ms | CPU 1.1x |
 | 1024x1024 | 100ms | 108ms | CPU 1.1x |
 | 1920x1080 | 207ms | 234ms | CPU 1.1x |
 | 4096x4096 | 1630ms | 2044ms | CPU 1.3x |
 
-GPU thang khi xu ly batch lon tren card manh (T4/A100+).
+GPU thắng khi xử lý batch lớn trên card mạnh (T4/A100+).
 
-## License
+## Giấy phép
 
 MIT
