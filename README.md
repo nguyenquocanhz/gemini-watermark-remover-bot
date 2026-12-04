@@ -66,9 +66,15 @@ benchmark_colab.ipynb     # Google Colab benchmark
 
 ## Benchmark
 
+### So sánh tổng quan
+
+![GPU Speedup Comparison](assets/benchmark_comparison.png)
+
 ### Google Colab — Tesla T4 (14.6 GB VRAM)
 
 **Detection (NCC + gradient match):**
+
+![Detection Benchmark T4](assets/benchmark_detection_t4.png)
 
 | Kích thước | CPU | GPU T4 | Kết quả |
 |------------|-----|--------|---------|
@@ -79,6 +85,8 @@ benchmark_colab.ipynb     # Google Colab benchmark
 
 **Full pipeline (detect + remove + encode):**
 
+![Full Pipeline Benchmark T4](assets/benchmark_pipeline_t4.png)
+
 | Kích thước | CPU | GPU T4 | Kết quả |
 |------------|-----|--------|---------|
 | 512x512 | 23ms | 20ms | GPU 1.1x |
@@ -88,6 +96,8 @@ benchmark_colab.ipynb     # Google Colab benchmark
 
 **Batch processing (1024x1024):**
 
+![Batch Processing Benchmark T4](assets/benchmark_batch_t4.png)
+
 | Số ảnh | CPU | GPU T4 | Kết quả |
 |--------|-----|--------|---------|
 | 10 | 1051ms | 748ms | GPU 1.4x |
@@ -95,6 +105,8 @@ benchmark_colab.ipynb     # Google Colab benchmark
 | 100 | 11788ms | 7676ms | **GPU 1.5x** |
 
 ### GTX 1650 Ti (4 GB VRAM)
+
+![GTX 1650 Ti Benchmark](assets/benchmark_1650ti.png)
 
 | Kích thước | CPU | GPU | Kết quả |
 |------------|-----|-----|---------|
@@ -108,4 +120,10 @@ benchmark_colab.ipynb     # Google Colab benchmark
 
 ## Giấy phép
 
-MIT
+**Custom Non-Commercial License with Revenue Sharing**
+
+- Miễn phí cho mục đích cá nhân, học tập, nghiên cứu
+- **CẤM** sử dụng thương mại / kinh doanh
+- **ĐƯỢC PHÉP** kinh doanh nếu chia sẻ hoa hồng (revenue share) cho chủ repo
+
+Xem chi tiết: [LICENSE](LICENSE)

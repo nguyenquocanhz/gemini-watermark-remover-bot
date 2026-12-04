@@ -1,21 +1,54 @@
-MIT License
+Custom Non-Commercial License with Revenue Sharing
 
-Copyright (c) 2024
+Copyright (c) 2024 nguyenquocanhz
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. QUYỀN SỬ DỤNG (USAGE RIGHTS)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   Bạn được phép:
+   - Sử dụng, sao chép, sửa đổi phần mềm cho mục đích cá nhân, học tập, nghiên cứu.
+   - Chia sẻ và phân phối phần mềm gốc hoặc bản sửa đổi cho mục đích phi thương mại.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   You are permitted to:
+   - Use, copy, and modify the Software for personal, educational, and research purposes.
+   - Share and distribute the original or modified Software for non-commercial purposes.
+
+2. CẤM SỬ DỤNG THƯƠNG MẠI (COMMERCIAL USE PROHIBITED)
+
+   NGHIÊM CẤM sử dụng phần mềm này cho mục đích kinh doanh, thương mại, hoặc tạo
+   ra lợi nhuận dưới mọi hình thức mà KHÔNG có sự đồng ý bằng văn bản từ chủ sở hữu.
+
+   Commercial use of this Software — including but not limited to selling, offering as
+   a paid service, integrating into commercial products, or generating revenue in any
+   form — is STRICTLY PROHIBITED without prior written consent from the copyright holder.
+
+3. NGOẠI LỆ: CHIA SẺ HOA HỒNG (EXCEPTION: REVENUE SHARING)
+
+   Sử dụng thương mại ĐƯỢC PHÉP nếu bạn chia sẻ hoa hồng (revenue share) cho chủ
+   repo theo thoả thuận riêng. Liên hệ chủ repo để thương lượng tỷ lệ hoa hồng
+   trước khi triển khai thương mại.
+
+   Commercial use IS PERMITTED if you agree to share a commission (revenue share) with
+   the repository owner under a separate agreement. Contact the repository owner to
+   negotiate the revenue share percentage before any commercial deployment.
+
+   Liên hệ / Contact: https://github.com/nguyenquocanhz
+
+4. ĐIỀU KIỆN (CONDITIONS)
+
+   - Giữ nguyên thông báo bản quyền và giấy phép này trong mọi bản sao.
+   - Ghi rõ nguồn gốc (attribution) khi sử dụng hoặc phân phối.
+   - Không được xoá hoặc che giấu thông tin tác giả.
+
+   - Retain this copyright notice and license in all copies.
+   - Provide clear attribution when using or distributing.
+   - Do not remove or obscure author information.
+
+5. MIỄN TRỪ TRÁCH NHIỆM (DISCLAIMER)
+
+   PHẦN MỀM ĐƯỢC CUNG CẤP "NGUYÊN TRẠNG", KHÔNG CÓ BẤT KỲ BẢO ĐẢM NÀO, DÙ ĐƯỢC
+   THỂ HIỆN RÕ RÀNG HAY NGỤ Ý. TÁC GIẢ KHÔNG CHỊU TRÁCH NHIỆM VỀ BẤT KỲ THIỆT HẠI
+   NÀO PHÁT SINH TỪ VIỆC SỬ DỤNG PHẦN MỀM.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+   THE AUTHORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM THE USE OF THE SOFTWARE.
