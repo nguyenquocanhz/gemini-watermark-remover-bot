@@ -64,7 +64,37 @@ benchmark.py              # Benchmark CPU vs GPU
 benchmark_colab.ipynb     # Google Colab benchmark
 ```
 
-## Benchmark (GTX 1650 Ti vs CPU)
+## Benchmark
+
+### Google Colab — Tesla T4 (14.6 GB VRAM)
+
+**Detection (NCC + gradient match):**
+
+| Kích thước | CPU | GPU T4 | Kết quả |
+|------------|-----|--------|---------|
+| 512x512 | 23ms | 22ms | Ngang |
+| 1024x1024 | 78ms | 44ms | **GPU 1.7x** |
+| 1920x1080 | 173ms | 94ms | **GPU 1.8x** |
+| 4096x4096 | 1623ms | 966ms | **GPU 1.7x** |
+
+**Full pipeline (detect + remove + encode):**
+
+| Kích thước | CPU | GPU T4 | Kết quả |
+|------------|-----|--------|---------|
+| 512x512 | 23ms | 20ms | GPU 1.1x |
+| 1024x1024 | 99ms | 84ms | GPU 1.2x |
+| 1920x1080 | 209ms | 158ms | **GPU 1.3x** |
+| 4096x4096 | 2226ms | 1613ms | **GPU 1.4x** |
+
+**Batch processing (1024x1024):**
+
+| Số ảnh | CPU | GPU T4 | Kết quả |
+|--------|-----|--------|---------|
+| 10 | 1051ms | 748ms | GPU 1.4x |
+| 25 | 3953ms | 2025ms | **GPU 2.0x** |
+| 100 | 11788ms | 7676ms | **GPU 1.5x** |
+
+### GTX 1650 Ti (4 GB VRAM)
 
 | Kích thước | CPU | GPU | Kết quả |
 |------------|-----|-----|---------|
@@ -73,7 +103,8 @@ benchmark_colab.ipynb     # Google Colab benchmark
 | 1920x1080 | 207ms | 234ms | CPU 1.1x |
 | 4096x4096 | 1630ms | 2044ms | CPU 1.3x |
 
-GPU thắng khi xử lý batch lớn trên card mạnh (T4/A100+).
+> Card yếu (GTX 1650 Ti): CPU nhanh hơn do overhead transfer lớn hơn lợi ích GPU.
+> Card mạnh (T4/A100+): GPU nhanh hơn 1.3-2.0x, đặc biệt khi xử lý batch.
 
 ## Giấy phép
 
