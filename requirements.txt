@@ -1,0 +1,9 @@
+python-telegram-bot==21.10
+opencv-python-headless==4.10.0.84
+Pillow==11.1.0
+numpy==2.2.3
+
+# GPU (optional — bot auto-fallback to CPU if not installed)
+# Pick ONE matching your CUDA version:
+#   pip install cupy-cuda12x    # CUDA 12.x (RTX 30/40/50 series)
+#   pip install cupy-cuda11x    # CUDA 11.x (GTX 10/16/20 series)
